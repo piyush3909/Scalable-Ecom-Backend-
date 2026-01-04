@@ -1,0 +1,754 @@
+[
+  {
+    "name": "Bluetooth Earbuds",
+    "description": "Compact wireless earbuds with charging case.",
+    "price": 129,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1518443895471-27b7f6b1a7b1",
+    "stock": 60
+  },
+  {
+    "name": "Smart Fitness Band",
+    "description": "Track your daily activity and sleep.",
+    "price": 59,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1516574187841-cb9cc2ca948b",
+    "stock": 80
+  },
+  {
+    "name": "Gaming Mouse",
+    "description": "High precision mouse with RGB lighting.",
+    "price": 49,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1587829741301-dc798b83add3",
+    "stock": 45
+  },
+  {
+    "name": "Mechanical Keyboard",
+    "description": "Tactile mechanical keyboard for productivity.",
+    "price": 149,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8",
+    "stock": 35
+  },
+  {
+    "name": "Portable Speaker",
+    "description": "Water-resistant Bluetooth speaker.",
+    "price": 99,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1512446816042-444d6412678c",
+    "stock": 55
+  },
+  {
+    "name": "Casual T-Shirt",
+    "description": "Soft cotton t-shirt for everyday wear.",
+    "price": 25,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab",
+    "stock": 120
+  },
+  {
+    "name": "Denim Jeans",
+    "description": "Slim fit blue denim jeans.",
+    "price": 60,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d",
+    "stock": 70
+  },
+  {
+    "name": "Hooded Sweatshirt",
+    "description": "Warm hoodie with front pocket.",
+    "price": 45,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1520975867597-0f1c2c3a4e8a",
+    "stock": 65
+  },
+  {
+    "name": "Leather Jacket",
+    "description": "Classic black leather jacket.",
+    "price": 199,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1521335629791-ce4aec67ddaf",
+    "stock": 20
+  },
+  {
+    "name": "Running Shoes",
+    "description": "Lightweight shoes for daily running.",
+    "price": 120,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff",
+    "stock": 50
+  },
+  {
+    "name": "Ceramic Coffee Mug",
+    "description": "Minimalist ceramic mug.",
+    "price": 15,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1509042239860-f550ce710b93",
+    "stock": 200
+  },
+  {
+    "name": "Table Lamp",
+    "description": "Modern bedside table lamp.",
+    "price": 40,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c",
+    "stock": 45
+  },
+  {
+    "name": "Wall Clock",
+    "description": "Minimal wooden wall clock.",
+    "price": 35,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1501139083538-0139583c060f",
+    "stock": 30
+  },
+  {
+    "name": "Throw Pillow",
+    "description": "Soft decorative pillow.",
+    "price": 20,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1586023492125-27b2c045efd7",
+    "stock": 90
+  },
+  {
+    "name": "Kitchen Knife Set",
+    "description": "Stainless steel knife set.",
+    "price": 75,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1600891964599-f61ba0e24092",
+    "stock": 40
+  },
+  {
+    "name": "Self Help Book",
+    "description": "Improve habits and productivity.",
+    "price": 18,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794",
+    "stock": 100
+  },
+  {
+    "name": "Programming Guide",
+    "description": "Beginner-friendly programming book.",
+    "price": 30,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1516979187457-637abb4f9353",
+    "stock": 60
+  },
+  {
+    "name": "Business Strategy Book",
+    "description": "Insights into modern business.",
+    "price": 22,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1524995997946-a1c2e315a42f",
+    "stock": 55
+  },
+  {
+    "name": "Novel Collection",
+    "description": "Bestselling fiction novel.",
+    "price": 16,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c",
+    "stock": 80
+  },
+  {
+    "name": "Science Encyclopedia",
+    "description": "Comprehensive science reference.",
+    "price": 45,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1495446815901-a7297e633e8d",
+    "stock": 25
+  },
+  {
+    "name": "Face Moisturizer",
+    "description": "Hydrating daily face cream.",
+    "price": 28,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1556228453-efd6c1ff04f6",
+    "stock": 90
+  },
+  {
+    "name": "Lipstick Set",
+    "description": "Matte finish lipstick set.",
+    "price": 35,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9",
+    "stock": 70
+  },
+  {
+    "name": "Hair Dryer",
+    "description": "Quick dry professional hair dryer.",
+    "price": 65,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348",
+    "stock": 40
+  },
+  {
+    "name": "Perfume Spray",
+    "description": "Long-lasting floral fragrance.",
+    "price": 55,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1500835556837-99ac94a94552",
+    "stock": 50
+  },
+  {
+    "name": "Makeup Brush Set",
+    "description": "Professional makeup brushes.",
+    "price": 32,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796",
+    "stock": 85
+  },
+  {
+    "name": "Wireless Charger",
+    "description": "Fast wireless charging pad.",
+    "price": 35,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1591290619762-c588e1a0b5d6",
+    "stock": 75
+  },
+  {
+    "name": "USB-C Hub",
+    "description": "Multi-port USB hub adapter.",
+    "price": 45,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1625948515291-69613efd103f",
+    "stock": 50
+  },
+  {
+    "name": "Webcam HD",
+    "description": "1080p webcam for video calls.",
+    "price": 79,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1597619475031-be5b10b2cd69",
+    "stock": 40
+  },
+  {
+    "name": "Phone Stand",
+    "description": "Adjustable smartphone stand.",
+    "price": 22,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb",
+    "stock": 95
+  },
+  {
+    "name": "Power Bank",
+    "description": "20000mAh portable charger.",
+    "price": 55,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1609091839311-d5365f9ff1c5",
+    "stock": 70
+  },
+  {
+    "name": "Smartwatch",
+    "description": "Fitness tracking smartwatch.",
+    "price": 249,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30",
+    "stock": 30
+  },
+  {
+    "name": "Tablet Stand",
+    "description": "Aluminum tablet holder.",
+    "price": 28,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1585790050230-5dd28404f905",
+    "stock": 60
+  },
+  {
+    "name": "Laptop Sleeve",
+    "description": "Protective 15-inch laptop case.",
+    "price": 25,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1610365434417-4f51edb6cbd7",
+    "stock": 80
+  },
+  {
+    "name": "Monitor Stand",
+    "description": "Ergonomic monitor riser.",
+    "price": 38,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46",
+    "stock": 45
+  },
+  {
+    "name": "Cable Organizer",
+    "description": "Desktop cable management clips.",
+    "price": 12,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64",
+    "stock": 150
+  },
+  {
+    "name": "LED Strip Lights",
+    "description": "Smart RGB LED light strip.",
+    "price": 42,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1558618666-fcd25c85cd64",
+    "stock": 65
+  },
+  {
+    "name": "Screen Protector",
+    "description": "Tempered glass phone screen.",
+    "price": 15,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1601784551446-20c9e07cdbdb",
+    "stock": 200
+  },
+  {
+    "name": "VR Headset",
+    "description": "Virtual reality gaming headset.",
+    "price": 399,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac",
+    "stock": 15
+  },
+  {
+    "name": "Action Camera",
+    "description": "Waterproof 4K action cam.",
+    "price": 279,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f",
+    "stock": 25
+  },
+  {
+    "name": "Drone Camera",
+    "description": "GPS quadcopter with camera.",
+    "price": 499,
+    "category": "Electronics",
+    "image": "https://images.unsplash.com/photo-1473968512647-3e447244af8f",
+    "stock": 20
+  },
+  {
+    "name": "Polo Shirt",
+    "description": "Classic cotton polo shirt.",
+    "price": 35,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1586790170083-2f9ceadc732d",
+    "stock": 85
+  },
+  {
+    "name": "Cargo Pants",
+    "description": "Multi-pocket utility pants.",
+    "price": 55,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80",
+    "stock": 60
+  },
+  {
+    "name": "Winter Coat",
+    "description": "Warm insulated parka jacket.",
+    "price": 179,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1539533113208-f6df8cc8b543",
+    "stock": 30
+  },
+  {
+    "name": "Baseball Cap",
+    "description": "Adjustable sports cap.",
+    "price": 22,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1575428652377-a2d80e2277fc",
+    "stock": 100
+  },
+  {
+    "name": "Dress Shirt",
+    "description": "Formal button-down shirt.",
+    "price": 48,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf",
+    "stock": 70
+  },
+  {
+    "name": "Athletic Shorts",
+    "description": "Breathable workout shorts.",
+    "price": 28,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1591195853828-11db59a44f6b",
+    "stock": 90
+  },
+  {
+    "name": "Yoga Pants",
+    "description": "Stretchy high-waist leggings.",
+    "price": 42,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1506629082955-511b1aa562c8",
+    "stock": 75
+  },
+  {
+    "name": "Winter Scarf",
+    "description": "Soft wool blend scarf.",
+    "price": 32,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9",
+    "stock": 55
+  },
+  {
+    "name": "Leather Belt",
+    "description": "Genuine leather dress belt.",
+    "price": 38,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1624222247344-550fb60583bd",
+    "stock": 80
+  },
+  {
+    "name": "Wool Sweater",
+    "description": "Cozy knit pullover sweater.",
+    "price": 68,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1576566588028-4147f3842f27",
+    "stock": 45
+  },
+  {
+    "name": "Track Jacket",
+    "description": "Zip-up athletic jacket.",
+    "price": 52,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5",
+    "stock": 50
+  },
+  {
+    "name": "Chino Pants",
+    "description": "Casual khaki chinos.",
+    "price": 58,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1473966968600-fa801b869a1a",
+    "stock": 65
+  },
+  {
+    "name": "Summer Dress",
+    "description": "Floral print sundress.",
+    "price": 65,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1595777457583-95e059d581b8",
+    "stock": 40
+  },
+  {
+    "name": "Sneakers",
+    "description": "Casual canvas sneakers.",
+    "price": 75,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77",
+    "stock": 55
+  },
+  {
+    "name": "Backpack",
+    "description": "Laptop backpack with USB port.",
+    "price": 49,
+    "category": "Clothing",
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62",
+    "stock": 60
+  },
+  {
+    "name": "Area Rug",
+    "description": "Soft geometric pattern rug.",
+    "price": 85,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c",
+    "stock": 35
+  },
+  {
+    "name": "Desk Organizer",
+    "description": "Bamboo desktop organizer.",
+    "price": 24,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1592078615290-033ee584e267",
+    "stock": 70
+  },
+  {
+    "name": "Plant Pot",
+    "description": "Ceramic planter with drainage.",
+    "price": 18,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1485955900006-10f4d324d411",
+    "stock": 120
+  },
+  {
+    "name": "Picture Frame",
+    "description": "Wooden photo frame 8x10.",
+    "price": 22,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1513519245088-0e12902e35ca",
+    "stock": 95
+  },
+  {
+    "name": "Candle Set",
+    "description": "Scented soy candles pack of 3.",
+    "price": 32,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1602874801006-95415c52c90e",
+    "stock": 85
+  },
+  {
+    "name": "Bath Towel Set",
+    "description": "Soft cotton towel set.",
+    "price": 45,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1610557892470-55d9e80c0bce",
+    "stock": 60
+  },
+  {
+    "name": "Storage Basket",
+    "description": "Woven storage basket.",
+    "price": 28,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1604762524889-bc2390795f5c",
+    "stock": 75
+  },
+  {
+    "name": "Mirror Wall Art",
+    "description": "Round decorative mirror.",
+    "price": 55,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1618220179428-22790b461013",
+    "stock": 40
+  },
+  {
+    "name": "Bedding Set",
+    "description": "Queen size duvet cover set.",
+    "price": 89,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304",
+    "stock": 45
+  },
+  {
+    "name": "Cutting Board",
+    "description": "Bamboo cutting board.",
+    "price": 26,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1594755047746-1678dbf674e1",
+    "stock": 80
+  },
+  {
+    "name": "Spice Rack",
+    "description": "Countertop spice organizer.",
+    "price": 35,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1596040008851-91273707e5b4",
+    "stock": 50
+  },
+  {
+    "name": "Trash Can",
+    "description": "Stainless steel pedal bin.",
+    "price": 42,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1610557992436-1c04b8f8b9b5",
+    "stock": 55
+  },
+  {
+    "name": "Shower Curtain",
+    "description": "Waterproof fabric curtain.",
+    "price": 24,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1620121478247-ec786b9be2fa",
+    "stock": 70
+  },
+  {
+    "name": "Coat Rack",
+    "description": "Standing hall tree rack.",
+    "price": 68,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1595428774223-ef52624120d2",
+    "stock": 30
+  },
+  {
+    "name": "Bookshelf",
+    "description": "5-tier wooden bookshelf.",
+    "price": 95,
+    "category": "Home",
+    "image": "https://images.unsplash.com/photo-1594620302200-9a762244a156",
+    "stock": 25
+  },
+  {
+    "name": "Mystery Novel",
+    "description": "Thrilling detective story.",
+    "price": 19,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1543002588-bfa74002ed7e",
+    "stock": 75
+  },
+  {
+    "name": "Cookbook",
+    "description": "Healthy meal recipes.",
+    "price": 28,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1590273990671-8c9ef5b2c45f",
+    "stock": 60
+  },
+  {
+    "name": "History Book",
+    "description": "World history overview.",
+    "price": 32,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1461360370896-922624d12aa1",
+    "stock": 45
+  },
+  {
+    "name": "Children's Book",
+    "description": "Illustrated bedtime stories.",
+    "price": 14,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b",
+    "stock": 95
+  },
+  {
+    "name": "Art Book",
+    "description": "Modern art collection.",
+    "price": 38,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1541963463532-d68292c34b19",
+    "stock": 40
+  },
+  {
+    "name": "Travel Guide",
+    "description": "Europe travel handbook.",
+    "price": 24,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1488646953014-85cb44e25828",
+    "stock": 50
+  },
+  {
+    "name": "Poetry Collection",
+    "description": "Contemporary poetry anthology.",
+    "price": 20,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1519682337058-a94d519337bc",
+    "stock": 55
+  },
+  {
+    "name": "Graphic Novel",
+    "description": "Superhero comic series.",
+    "price": 22,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1612036782180-6f0b6cd846fe",
+    "stock": 65
+  },
+  {
+    "name": "Biography",
+    "description": "Inspiring life story.",
+    "price": 26,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1553729459-efe14ef6055d",
+    "stock": 50
+  },
+  {
+    "name": "Finance Book",
+    "description": "Personal finance guide.",
+    "price": 25,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1633158829585-23ba8f7c8caf",
+    "stock": 70
+  },
+  {
+    "name": "Sci-Fi Novel",
+    "description": "Space adventure epic.",
+    "price": 21,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1532012197267-da84d127e765",
+    "stock": 60
+  },
+  {
+    "name": "Photography Book",
+    "description": "Landscape photography.",
+    "price": 35,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1497633762265-9d179a990aa6",
+    "stock": 40
+  },
+  {
+    "name": "Mindfulness Book",
+    "description": "Meditation and wellness guide.",
+    "price": 18,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1544947950-fa07a98d237f",
+    "stock": 85
+  },
+  {
+    "name": "Philosophy Book",
+    "description": "Introduction to philosophy.",
+    "price": 29,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1457369804613-52c61a468e7d",
+    "stock": 45
+  },
+  {
+    "name": "Music Theory Book",
+    "description": "Beginner music theory.",
+    "price": 27,
+    "category": "Books",
+    "image": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d",
+    "stock": 50
+  },
+  {
+    "name": "Face Serum",
+    "description": "Anti-aging vitamin C serum.",
+    "price": 42,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be",
+    "stock": 75
+  },
+  {
+    "name": "Nail Polish Set",
+    "description": "12 color nail polish kit.",
+    "price": 29,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1604654894610-df63bc536371",
+    "stock": 80
+  },
+  {
+    "name": "Face Mask",
+    "description": "Clay detox face mask.",
+    "price": 22,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908",
+    "stock": 90
+  },
+  {
+    "name": "Shampoo Set",
+    "description": "Sulfate-free hair care duo.",
+    "price": 38,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1571875257727-256c39da42af",
+    "stock": 70
+  },
+  {
+    "name": "Eye Shadow Palette",
+    "description": "20 color eyeshadow collection.",
+    "price": 45,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1512207736890-6ffed8a84e8d",
+    "stock": 55
+  },
+  {
+    "name": "Body Lotion",
+    "description": "Moisturizing body cream.",
+    "price": 24,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1571875257727-256c39da42af",
+    "stock": 85
+  },
+  {
+    "name": "Sunscreen SPF 50",
+    "description": "Broad spectrum face sunscreen.",
+    "price": 26,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1556228720-195a672e8a03",
+    "stock": 95
+  },
+  {
+    "name": "Eyeliner Pen",
+    "description": "Waterproof liquid eyeliner.",
+    "price": 18,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1631214524020-7e18db9a8f92",
+    "stock": 100
+  },
+  {
+    "name": "Face Cleanser",
+    "description": "Gentle foaming cleanser.",
+    "price": 20,
+    "category": "Beauty",
+    "image": "https://images.unsplash.com/photo-1556228578-8c89e6adf883",
+    "stock": 105
+  }
+] 
